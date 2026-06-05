@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Page Student 1 - Inuka Wijerathna</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+a{
+    color: white;
+}
+h3{
+    color: #fdb80b;
+}
+headings1.h2{
+    color: #fdb80b;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('assets/pageeditor-st1-bg.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+main {
+    flex: 3;
+}
+aside {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+    color: white;
+    margin-bottom: 40px;
+
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+
+}
+section {
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    color: white;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+.ref li{
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+aside a{
+    text-decoration : none;
+}
+
+aside li{
+    padding-bottom: 4px;
+}
+
+.stud {
+    text-align: center;
+    line-height: 0;
+    background-color: #cbccc2ef;
+    color: #fdb80b;
+    margin-top: 8px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+main {
+    flex: 3;
+}
+aside {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+    color: white;
+    margin-bottom: 40px;
+
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+
+}
+section {
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    color: white;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+.ref li{
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+aside a{
+    text-decoration : none;
+}
+
+aside li{
+    padding-bottom: 4px;
+}
+
+.stud {
+    text-align: center;
+    line-height: 0;
+    background-color: #cbccc2ef;
+    color: #fdb80b;
+    margin-top: 8px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+
+/* Fixed Go to Top Button */
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background: #fdb80b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#topBtn:hover {
+    background: #8d6d0e;
+}
+
+/* Fixed Go to Top Button */
+        #topBtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            background: #fdb80b;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+
+  </style>
+</head>
+<body>
+   <!-- Header section containing navigation menu -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+<img align="left" src="assets/logo.png" width=225" >
+
+            </a>
+
+            <!-- Menu checkbox for mobile responsiveness -->
+            <input type="checkbox" id="check">
+
+            <!-- Navigation menu -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li class="nav-item"><a href="table.html" class="nav-link">Table</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">User Profile</a></li>
+                <li class="nav-item"><a href="feedback.html" class="nav-link">Feedback</a></li>
+                <li class="nav-item"><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+                <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+                <!-- Close button for mobile menu -->
+                <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+            </ul>
+
+            <!-- Open menu button (hamburger icon) -->
+            <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+        </nav>
+    </header
+<main><br><br><br><br><br>
+    <section class="stud">
+        <h2 class="headings1">Inuka Wijerathna, Student 1</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update the content of the following sections with the information that corresponds to the pages you implemented  -->
+
+            <section>
+                <h2 class="headings1" id="splashVal">Splash Page Validation Report</h2>
+                    <p>The Splash Screen page passed validation with no errors. I ensured that all visual elements loaded correctly and adhered to a clean, modern design. The page includes a full-screen image, an introductory message, and animated transitions, all of which were tested to ensure they meet HTML and CSS standards.</p> 
+                    <img width="90%" src="assets/validationSnapshots/validation_splash.png">
+                                    
+                <a href="pageEditor_ST1.html"><h3>Back to Page Editor page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+            </section>
+
+            <section>
+                <h2 class="headings1" id="volunteerVal">Volunteer Page Validation Report</h2>
+                <p>The Volunteer page passed validation with no errors. I carefully reviewed the page’s layout, making sure all headings adhered to a clear and logical structure. Internal links were verified to work properly and direct users to the relevant sections. Each of these elements was validated to ensure they meet the highest HTML standards, providing a smooth and user-friendly experience for those looking to get involved.
+
+</p>
+                    <img width="90%" src="assets/validationSnapshots/validation_splash.png">
+                                    
+                    <a href="pageEditor_ST1.html"><h3>Back to Page Editor page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->            </section></a></p>
+
+            <section>
+                <h2 class="headings1" id="contentVal">Content Page Validation Report</h2>
+                <p>The Content page passed validation with no errors. I paid special attention to the structure of the page, ensuring all headings followed a logical hierarchy and that all internal links were correctly implemented. The page includes a variety of HTML elements including lists, and images, all of which were validated to ensure they meet HTML standards.</p>
+                    <img width="90%" src="assets/validationSnapshots/validation_splash.png">
+                                    
+                    <a href="pageEditor_ST1.html"><h3>Back to Page Editor page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+            </section></a></p>
+
+
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core Pages Developed:</h3>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul> 
+                        <li><a href="#splashVal">Splash page validation</a></li>
+                        <li><a href="#volunteerVal">Volunteer page validation</a></li>
+                        <li><a href="#contentVal">Content page validation</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul>
+                        <li><a href="home.html">Home page </a></li>
+                        <li><a href="table.html">Table page</a></li>
+                        <li><a href="content_ST2.html">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul>
+                        <li><a href="feedback.html">Feedback page</a> </li>
+                        <li><a href="team.html">Team page</a></li>
+                        <li><a href="content_ST3.html">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul>
+                        <li><a href="profile.html">Profile page </a></li>
+                        <li><a href="sitemap.html">Sitemap page</a></li>
+                        <li><a href="content_ST4.html">Content page</a></li>
+                    </ul>
+            </ul>
+        </aside>
+    </div>
+</main>
+
+<button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">Go to Top</button>
+    <!-- Footer section -->
+    <footer>
+        <div class="footer-container">
+
+            <!-- Social media links -->
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <!-- Footer copyright text -->
+            <p class="footer-text">&copy; 2025 Energy for All. All Rights Reserved.</p>
+<br>
+        </div>
+        <!-- Page Editors Links for different team members -->
+        <nav>
+            <a href="pageEditor_ST1.html">Student 1 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST2.html">Student 2 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST3.html">Student 3 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST4.html">Student 4 - Editor Page</a> <strong>|</strong>
+        </nav>
+    </footer>
+
+</body>
+</html>

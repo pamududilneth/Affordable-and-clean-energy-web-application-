@@ -1,0 +1,109 @@
+body {
+    background-image: url(assets/lightbulb.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    backdrop-filter: blur(5px);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+main{
+    position: bottom;
+    padding: 180px;
+    margin-bottom: 100px;
+    padding-top: 40px;
+    
+}
+/* editor content */
+.editor-contenet {
+    position: relative;
+    top: 150px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: rgba(255, 255, 255, 0.573);
+    border-radius: 18px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.editor-section {
+    margin-bottom: 20px;
+}
+
+.editor-section h2 {
+    border-bottom: 2px solid rgb(253, 184, 11);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.task-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.task-list li {
+    margin-bottom: 20px;
+}
+
+.external-link::after {
+    content: " ↗";
+    font-size: 0.8em;
+}
+
+.reference-list {
+    padding-left: 1rem;
+}
+
+.reference-list li {
+    margin-bottom: 0.5rem;
+}
+
+nav a{
+    color: white;
+}
+
+
+
+/* Heading style */
+aside h3 {
+    font-size: 1.8em;
+    color: black;
+    margin-bottom: 15px;
+}
+
+/* Top-level list */
+.top-ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.top-ul > li {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Nested list */
+.top-ul ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.top-ul ul li {
+    font-size: 1em;
+    margin-bottom: 8px;
+}
+
+/* Links */
+.top-ul a {
+    text-decoration: underline;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    transition: color 0.3s ease-in-out;
+}
+

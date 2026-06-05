@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student - provide your student name</title>
+
+    <link rel="stylesheet" href="pageEditor_ST3.css"> <!-- External CSS link -->
+    <link rel="stylesheet" href="assets/style2.css">
+
+     <!-- Font Awesome for icons -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+</head>
+<body>
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    <header id="top">
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">
+                    <img class="image-logo" src="assets/logo1.png" width ="50">+Energy for All
+                </h2>
+            <input type="checkbox" id="check">
+             <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li class="nav-item"><a href="table.html" class="nav-link">Table</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">User Profile</a></li>
+                <li class="nav-item"><a href="feedback.html" class="nav-link">Feedback</a></li>
+                <li class="nav-item"><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+                <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+                <!-- Close button for mobile menu -->
+                <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+            </ul>
+            <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+        </nav>
+    </header>
+
+    <section class="stud">
+        <h2>Student name, student role</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 id="Feedback">Feedback Page</h2>
+                    <h3>Technical Description</h3>
+                    <br/>
+                        <p>The page is a feedback form where users can submit their feedback, rate the website, and upload files.
+                            <br/>
+                            <h4>HTML Tags:</h4> 
+                            <br/>
+                            <b>form tag:</b> Used to collect user input. <br/>
+                            <b>input type="text", input type="email", input type="date", input type="tel" tags:</b> Ensures appropriate input types for user data collection.
+                            <br/>
+                            <b>textarea:</b> Allows users to provide detailed feedback.
+                            <br/>
+                            <b>select</b> tag with <b>option</b> tag: Used to create dropdowns for user ratings and feedback categorization.
+                            <br/>
+                            <b>button:</b> Used for user interaction.
+                            <br/>
+                            <b>script:</b> JavaScript is included for dynamic behavior, like updating star ratings, handling form submission, and conditional dropdown visibility.
+                        </p> 
+                    <br/>
+                    <h3>Accessibility</h3>
+                    <br/>
+                        <p><b>Form labels (label for=""):</b> Ensures screen readers can associate inputs with descriptions.
+                            <b>Required attributes (required, pattern, title):</b> Provides validation and better usability.
+                            <b>Keyboard-friendly interactions:</b> Drop-down selections and radio buttons are accessible via keyboard navigation.
+                            <b>Color contrast:</b> Needs verification in CWK/FBstyle.css to ensure readability.
+                            <b>Error handling:</b> Alerts are used for validation, which may not be ideal for screen readers.</p>
+                    <br/>
+                    <h3>Link to the Feedback page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="Feedback.html">link to the Feedback page</a>,</p> <!-- Update the path to link -->
+
+                    
+            </section>
+
+            <section>
+                <h2 id="Team">Team Page</h2>
+                <h3>Technical Description</h3>
+                <br/>
+                    <p>The page displays team members using a grid-based design.
+                        <br/>
+                        <h4>HTML Tags:</h4> 
+                        <br/>
+                        <b>div class="team-member"</b> Groups individual team profiles.                        
+                        <br/>
+                        <b>img:</b> Displays circular profile images.
+                        <br/>
+                        <b>h3</b> and <b>p</b> tag: Contains text-based details about each member.
+                        <br/>
+                        <b>style:</b> CSS is defined inline instead of using an external file
+                    </p> 
+                <h3>CSS techniques</h3>
+                <br/>
+                <p> 
+                    <br/>
+                    <b>Flexbox (display: flex; flex-wrap: wrap;): </b>Arranges team members responsively.                        
+                    <br/>
+                    <b>Hover Effects (.team-member:hover img): </b> Enlarges and reduces opacity of images.
+                    <br/>
+                    <b>Absolute Positioning (position: absolute;): </b> Used for member details to appear as a tooltip.
+                    <br/>
+                    <b>Border Radius (border-radius: 50%): </b>Ensures circular profile images.
+                </p> 
+                <br/>
+                <h3>Accessibility</h3>
+                <br/>
+                    <p><b>Contrast Issues: </b> Background colors (white on yellow footer) may need more contrast for readability.
+    
+                <br/>
+                <h3>Link to the Team page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                    <p><a href="Team.html">link to the Team page</a>,</p> <!-- Update the path to link -->
+
+            </section>
+
+            <section>
+                <h2 id="content">Content Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>Explain the HTML and CSS techniques used to implement this page. Justify the logic and purpose of the key tags and styling choices focusing on functionality and design without copying large code sections. Explain the purpose of key HTML tags and CSS properties. Specify key HTML tags and CSS properties used to create structure and styling.</p> 
+
+                    <h3>Accessibility</h3>
+                        <p>Explain how you used to addressed accessibility in this particular page you implemented.</p>
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST0.html#contentVal">Include a link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="content.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>Detail any challenges encountered during the implementation process and explain how they were resolved. Reflect on the lessons learned from overcoming these challenges.</p> 
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                    <p>Discuss how the pages you have created are compliant with Janet regulations governing web page publication. This includes demonstrating your understanding and application of these regulations. Be realistic and truthful.</p> 
+
+                    
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                <p>Provide links to resources you used following a consistent format (e.g., APA, MLA, or a simplified style). For example:<br><br>
+                    <ul class="ref">
+                        <li>iStock (2025) <i>iStock.</i> Available at: <a href="#">https://www.istockphoto.com/</a> (Last accessed: 11 Feb 2025).</li>
+                        <li>Duckett, J., 2011. HTML and CSS: Design and Build Websites,<i>John Willey&Sons. Inc. Indianappolis.</i></li>
+                    </ul>
+            </section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul> 
+                        <li><a href="#splash">Splash page</a></li>
+                        <li><a href="#volunteer">Volunteer page</a></li>
+                        <li><a href="#content">Content page</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul>
+                        <li><a href="#">Home page </a></li>
+                        <li><a href="#">Table page</a></li>
+                        <li><a href="#">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul>
+                        <li><a href="#">Feedback page</a> </li>
+                        <li><a href="#">Team page</a></li>
+                        <li><a href="#">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul>
+                        <li><a href="#">Profile page </a></li>
+                        <li><a href="#">Sitemap page</a></li>
+                        <li><a href="#">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="footer-text">&copy; 2025 Energy for All. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

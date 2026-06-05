@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student 2 - Pamudu Dilneth</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="assets/valstyle.css">
+    <link rel="stylesheet" href="pageEditor_ST2.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <!-- Website logo with text -->
+                <h2 class="logo-text">
+                    <img class="image-logo" src="assets/logo1.png" width="50">+Energy for All
+                </h2>
+            </a>
+
+            <!-- Menu checkbox for mobile responsiveness -->
+            <input type="checkbox" id="check">
+
+            <!-- Navigation menu -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li class="nav-item"><a href="table.html" class="nav-link">Table</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">User Profile</a></li>
+                <li class="nav-item"><a href="feedback.html" class="nav-link">Feedback</a></li>
+                <li class="nav-item"><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+                <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+                <!-- Close button for mobile menu -->
+                <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+            </ul>
+
+            <!-- Open menu button (hamburger icon) -->
+            <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+        </nav>
+    </header>
+
+    <!-- Main content section -->
+    <main>
+
+        <div class="editor-contenet" id="content-overview">
+            <section class="editor-section">
+                <h2>1. Content Overview</h2>
+                <p><b>Name:</b> Pamudu Dilneth</p>
+                <p><b>Role:</b> Student 2</p>
+                <h3>Completed Tasks/Pages:</h3>
+                <ul class="task-list">
+                    <li>Home Page</li>
+                    <li>Table</li>
+                </ul>
+            </section>
+
+            <section class="editor-section" id="technical-description">
+                <h2>2. Technical Description</h2>
+
+                <h3>Home Page</h3>
+                <p>Structure and Layout:</p>
+                <ul>
+                    <li>Uses semantic tags<code>&lt;header&gt;</code> , <code>&lt;main&gt;</code>
+                        <code>&lt;footer&gt;</code>for accessibility and SEO.
+                    </li>
+                    <li>Navigation menu <code>&lt;nav&gt;</code> contains an unordered list <code>&lt;ul&gt;</code>with
+                        links <code>&lt;a&gt;</code>, ensuring clear structure.</li>
+                </ul>
+                <p>responsive Design:</p>
+                <ul>
+                    <li>A checkbox <code>&lt;input type="checkbox"&gt;</code>toggles the mobile menu using CSS, with
+                        Font Awesome icons for open/close buttons.</li>
+                </ul>
+                <p>Content and Cards:</p>
+                <ul>
+                    <li>The main content <code>&lt;main class="title-content"&gt;</code> has a title
+                        <code>&lt;h1&gt;</code> and description <code>&lt;p&gt;</code>.
+                    </li>
+                    <li>Cards include images <code>&lt;img&gt;</code>, headings <code>&lt;h2&gt;</code>, and text
+                        <code>&lt;p&gt;</code>, styled within <code>&lt;div&gt;</code> elements.
+                    </li>
+                </ul>
+                <p>Footer:</p>
+                <ul>
+                    <li>Flip cards use nested <code>&lt;div&gt;</code> elements for the 3D effect.</li>
+                </ul><br>
+
+
+                <p>CSS techniques </p>
+                <ul>
+                    <li>body has a background image<code> (background-image: url(/images/lightbulb.jpg)) </code>with
+                        <code>backdrop-filter: blur(5px);</code> for a modern look.
+                    </li>
+                    <li>Cards have rounded corners <code>(border-radius: 12px;)</code>, shadows
+                        <code>(box-shadow)</code>, and hover transitions <code>(transform)</code>.
+                    </li>
+                    <li>3D flip effect uses <code>perspective, rotateY(180deg)</code>, and smooth transition.</li>
+                    <li>Buttons styled with padding, dark background, and rounded corners</li>
+                    <li>Hover effects <code>(box-shadow) </code>add interactivity.</li>
+                </ul><br>
+
+                <a href="home.html">
+                    <h3>Go To Home Screen</h3>
+                </a>
+
+                <a href="validation_ST2.html">
+                    <h3>Go To Validation Page</h3>
+                </a>
+
+
+
+
+                <h3>Table</h3>
+                <p>HTML Techniques Used:</p>
+                <ul>
+                    <li>The <code>&lt;head&gt;</code> section includes metadata, external CSS links
+                        <code>(table.css, style.css)</code>, and Font Awesome for icons.
+                    </li>
+                    <li>The main content is wrapped in a <code>&lt;main&gt;</code> tag, enhancing semantic structure.
+                    </li>
+                    <li>The table is structured with code<code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>,
+                        <code>&lt;tbody&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, and
+                        <code>&lt;td&gt;</code> tags, ensuring proper table semantics and accessibility.
+                    </li>
+                </ul>
+                <p>CSS techniques:</p>
+                <ul>
+                    <li>The <code>.table-container</code> is styled with a semi-transparent black background
+                        <code>(#00000091)</code>, rounded corners <code>(border-radius: 10px)</code>, and a box-shadow
+                        effect.
+                    </li>
+                    <li>The table rows and cells use padding <code>(padding: 15px) </code>and border-collapse to
+                        maintain clean separation.</li>
+                    <li>Flexbox <code>(display: flex)</code> is used to align and justify the navigation items.</li>
+                    <li>The .remove class uses green coloring <code>(color: green)</code> and cursor styling to indicate
+                        interactivity.</li>
+                </ul><br>
+
+                <a href="table.html">
+                    <h3>Go To Table Page</h3>
+                </a>
+
+                <a href="validation_ST2.html">
+                    <h3>Go To Validation Page</h3>
+                </a>
+
+            </section>
+
+            <section class="editor-section" id="organization">
+                <h2>3. Organization</h2>
+                <p>The content is structured with clear headings and well-organized sections, and the navigation is
+                    customized to include links that direct to specific parts of the page.</p><br>
+                <ul>
+                    <li><a href="#content-overview">Content Overview</a></li>
+                    <li><a href="#technical-description">Technical Description</a></li>
+                    <li><a href="#organization">Organization</a></li>
+                    <li><a href="#links">Links</a></li>
+                    <li><a href="#challenges">Challenges and Lessons Learned</a></li>
+                    <li><a href="#accessibility">Accessibility</a></li>
+                    <li><a href="#compliance">Compliance</a></li>
+                    <li><a href="#references">References</a></li>
+                </ul>
+            </section>
+
+            <section class="editor-section" id="links">
+                <h2>4. Links</h2>
+                <ul class="task-list">
+                    <li><a href="home.html" target="_blank" class="external-link">Home Page</a></li>
+                    <li><a href="table.html" target="_blank" class="external-link">Table Page</a></li>
+                    <li><a href="content_ST2.html" target="_blank" class="external-link"> Content
+                            Page</a></li>
+                    <li><a href="validation_ST2.html" target="_blank" class="external-link">Validation
+                            Page</a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="editor-section" id="challenges">
+                <h2>5. Challenges and Lessons Learned</h2>
+                <p>Several challenges were encountered during the implementation of these pages.</p>
+                <ul>
+                    <li><strong>Mobile Responsiveness Issue:</strong> The page layout didn't adjust well on mobile
+                        devices, especially the navigation menu and card grid, so I added <code>@media</code> queries to
+                        apply responsive design, making elements like the navbar, cards, and images stack vertically on
+                        smaller screens for better readability.</li>
+                    <li><strong>Image Sizing and Positioning:</strong> Another challenge was image sizing and alignment,
+                        as they were either stretched or didn't fit properly. I resolved this by using
+                        <code>object-fit: cover</code> to ensure proportional images and consistent margin and padding
+                        for uniform spacing.
+                    </li>
+                    <li><strong>Flexbox and Grid Layouts:</strong> I gained more experience using flexbox and grid to
+                        create responsive layouts. These techniques were instrumental in aligning and positioning
+                        elements correctly within the design.</li>
+
+                </ul>
+                <p>These challenges highlighted the need for careful planning, testing across different devices, and
+                    integrating accessibility from the beginning of the design process.</p>
+            </section>
+
+            <section class="editor-section" id="accessibility">
+                <h2>6. Accessibility</h2>
+
+                <p>The web pages prioritized accessibility standards when designed by implementing essential
+                    user experience principles. The website enhances readability with simple text and maintains visual
+                    accessibility
+                    through properly chosen color contrasts for users with impaired vision. Screen readers gain access
+                    to images because every visual component
+                    includes descriptive text known as alt text. Users with restricted mobility can easily browse the
+                    site through the keyboard-accessible
+                    buttons and links and navigation menu. The site becomes more usable for all users through the
+                    adoption of these principles.</p>
+            </section>
+
+            <section class="editor-section" id="compliance">
+                <h2>7. Compliance</h2>
+                <p>The web pages comply with Janet regulations by adhering to accessibility and usability standards in
+                    the following ways:</p>
+                <ul>
+                    <li><strong>Web Content Accessibility Guidelines</strong> The pages follow WCAG principles, ensuring
+                        content is accessible, with alt text for images to support screen reader users.</li>
+                    <li><strong>Privacy and Data Security:</strong> Not a focus of the design, any data collection or
+                        user interaction would comply with data protection regulations like GDPR.</li>
+                    <li><strong>Responsive Design:</strong> The pages use responsive design with CSS media queries and
+                        flexible grids to ensure accessibility across devices.</li>
+                    <li><strong>Color Contrast:</strong> Adequate color contrast is maintained between text and
+                        background colors to ensure readability for users with visual impairments.</li>
+                    <li><strong>Simple Language:</strong> The content is written in a straightforward manner to be
+                        easily understood by a wide audience, including users with cognitive disabilities.</li>
+                </ul>
+            </section>
+
+            <section class="editor-section" id="references">
+                <h2>8. References</h2>
+                <ol class="reference-list">
+                    <li id="ref1">W3C. (2018). Web Content Accessibility Guidelines (WCAG) 2.1. <a
+                            href="https://www.w3.org/TR/WCAG21/" target="_blank"
+                            class="external-link">https://www.w3.org/TR/WCAG21/</a></li>
+                    <li id="ref2">MDN Web Docs. (2023). <a href="https://developer.mozilla.org/en-US/docs/Web/SVG"
+                            target="_blank" class="external-link">SVG: Scalable Vector Graphics</a>. Mozilla Developer Network.</li>
+                    <li id="ref3">MDN Web Docs. (2023). CSS: Cascading Style Sheets. <a
+                            href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"
+                            class="external-link">https://developer.mozilla.org/en-US/docs/Web/CSS</a></li>
+
+                </ol>
+            </section>
+            <aside>
+                <h3>Core pages developed:</h3>
+
+
+                <ul class="top-ul">
+
+                    <li>Student 1</li>
+                    <ul>
+                        <li><a href="splash.html">Splash Screen</a></li>
+                        <li><a href="volunteer.html">Volunteer page</a></li>
+                        <li><a href="content_ST1.html">Content page</a></li>
+                    </ul>
+                    <li>Student 2</li>
+                    <ul>
+                        <li><a href="home.html">Home page </a></li>
+                        <li><a href="table.html">Table page </a></li>
+                        <li><a href="content_ST2.html">Content page </a></li>
+                    </ul>
+                    <li>Student 3</li>
+                    <ul>
+                        <li><a href="feedback.html">Feedback page</a> </li>
+                        <li><a href="team.html">Team page</a></li>
+                        <li><a href="content_ST3.html">Content page</a></li>
+                    </ul>
+                    <li>Student 4</li>
+                    <ul>
+                        <li><a href="profile.html">Profile page </a></li>
+                        <li><a href="sitemap.html">Sitemap page</a></li>
+                        <li><a href="content_ST4.html">Content page</a></li>
+                    </ul>
+
+                </ul>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+        <div class="footer-container">
+
+            <!-- Social media links -->
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <!-- Footer copyright text -->
+            <p class="footer-text">&copy; 2025 Energy for All. All Rights Reserved.</p><br>
+        </div>
+
+        <!-- Page Editors Links for different team members -->
+        <nav>
+            <a href="validation_ST1.html">Student 1 - Validation</a><b> |</b>
+            <a href="validation_ST2.html">Student 2 - Validation</a><b> |</b>
+            <a href="validation_ST3.html">Student 3 - Validation</a><b> |</b>
+            <a href="validation_ST4.html">Student 4 - Validation</a><b> |</b>
+        </nav>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=2.5">
+    <title>Page Editor - H. D. T. Anuhas Karunarathna</title>
+
+    <link rel="stylesheet" href="pageEditor_ST4.css"> <!-- External CSS link -->
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <!-- Header section containing navigation menu -->
+    <header id="top">
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <!-- Website logo with text -->
+                <h2 class="logo-text">
+                    <img class="image-logo" src="assets/logo1.png" >Energy for All</h2>
+            </a>
+
+            <!-- Menu checkbox for mobile responsiveness -->
+            <input type="checkbox" id="check">
+
+            <!-- Navigation menu -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li class="nav-item"><a href="table.html" class="nav-link">Table</a></li>
+                <li class="nav-item"><a href="pages/profile.html" class="nav-link"> User Profile</a></li>
+                <li class="nav-item"><a href="feedback.html" class="nav-link">Feedback</a></li>
+                <li class="nav-item"><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+                <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+                <!-- Close button for mobile menu -->
+                <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+            </ul>
+
+            <!-- Open menu button (hamburger icon) -->
+            <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+        </nav>
+    </header>
+
+    <section class="stud">
+        <h2>H. D. T. Anuhas Karunarathna, Student Developer</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 id="splash">Splash Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The splash page was implemented using semantic HTML5 structure with a clean, modern design. The page features a responsive hero section with a gradient background, animated call-to-action buttons, and a brief introduction to the Energy for All initiative. Key HTML elements include the &lt;header&gt;, &lt;main&gt;, and &lt;footer&gt; tags for proper document structure, while &lt;section&gt; tags separate different content areas.</p>
+                        <p>CSS flexbox was utilized for the layout, allowing for responsive design across different screen sizes. The color palette uses shades of orange and yellow (rgb(253, 184, 11)) to convey energy and warmth, aligning with the theme of sustainable energy. Media queries were implemented to ensure the layout adapts seamlessly to mobile devices, with the navigation menu transforming into a hamburger menu on smaller screens.</p>
+                    
+                    <h3>Accessibility</h3>
+                        <p>Accessibility features incorporated into the splash page include proper semantic HTML elements, descriptive alt text for all images, sufficient color contrast (meeting WCAG AA standards), keyboard navigation support, and ARIA attributes where necessary. The page was tested with screen readers to ensure all content is accessible to users with visual impairments. Focus states for interactive elements were styled to be clearly visible, and text size is adjustable without breaking the layout.</p>
+                    
+                    <h3>Link to the validation page</h3>
+                        <p><a href="validation_ST0.html#splashVal">Splash page validation results</a>, showing compliance with W3C standards.</p>
+
+                    <h3>Link to the page</h3>
+                        <p><a href="splash.html">View the Splash page</a></p>
+            </section>
+
+            <section>
+                <h2 id="volunteer">Volunteer Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The volunteer page incorporates an interactive form using HTML5 form elements and validation. The page structure follows responsive design principles with CSS Grid and Flexbox for layout. The form includes various input types (&lt;input&gt;, &lt;select&gt;, &lt;textarea&gt;) with required attributes and pattern validation for appropriate fields.</p>
+                        <p>Custom styling was applied to form elements using CSS properties such as border-radius, box-shadow, and transition effects to create a user-friendly interface. The submission button features hover and active states for improved user feedback. Error messages are displayed using the :invalid CSS pseudo-class combined with JavaScript for a more interactive experience.</p>
+
+                    <h3>Accessibility</h3>
+                        <p>The volunteer form prioritizes accessibility through properly associated &lt;label&gt; elements for all form controls, clear instructions, error messages that are announced to screen readers, and keyboard-navigable components. ARIA attributes supplement HTML5 semantics where needed, and the form can be completed entirely via keyboard. A logical tab order was implemented to assist users navigating without a mouse.</p>
+
+                    <h3>Link to the validation page</h3>
+                        <p><a href="validation_ST0.html#volunteerVal">Volunteer page validation results</a>, confirming compliance with HTML5 standards.</p>
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="volunteer.html">View the Volunteer page</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Profile Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The profile page utilizes a two-column grid layout structure created with CSS Grid (grid-template-columns: 300px 1fr). The left column contains a persistent profile card with personal information, while the right column houses multiple content sections. Each section is contained within a card-like element with subtle hover effects (transform: translateY(-5px) and enhanced box-shadow on hover).</p>
+                        <p>The page features various interactive elements including skill bars with percentage indicators, a calendar showing volunteering availability, and a contact form. Icons from Font Awesome enhance visual communication, and a color scheme based on #5d70c9 (blue) creates a professional appearance. The UN goals section uses colored squares with numbers representing different Sustainable Development Goals.</p>
+
+                    <h3>Accessibility</h3>
+                        <p>The profile page includes numerous accessibility enhancements such as proper heading hierarchy, descriptive alt text for the profile image, sufficient color contrast between text and backgrounds, and ARIA attributes for interactive elements. The calendar uses proper table markup with headers for better screen reader interpretation. The contact form includes properly associated labels and clear focus states. All interactive elements are keyboard accessible, and the responsive design ensures content remains readable at various zoom levels.</p>
+
+                    <h3>Link to the validation page</h3>
+                        <p><a href="validation_ST0.html#contentVal">Profile page validation results</a>, showing HTML compliance.</p>
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="pages/profile.html">View the Profile page</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>During implementation, several key challenges emerged:</p>
+                    <ol>
+                        <li><strong>Responsive Navigation:</strong> Creating a navigation menu that worked seamlessly across all device sizes was challenging. The solution involved using CSS media queries and a checkbox hack for the mobile hamburger menu without requiring JavaScript. This taught me the importance of planning responsive breakpoints early in the design process.</li>
+                        <li><strong>Grid Layout for Profile Page:</strong> Maintaining a consistent grid layout for the profile page while ensuring it collapsed gracefully on mobile was difficult. I learned to use CSS Grid's auto-placement features and media queries to adjust the grid template columns based on screen width.</li>
+                        <li><strong>File Path Management:</strong> Managing file paths between the main directory and subdirectories (like the profile page in the pages folder) required careful attention to relative paths. This reinforced the importance of proper project structure planning.</li>
+                        <li><strong>Cross-Browser Compatibility:</strong> Ensuring consistent rendering across different browsers required extensive testing and some CSS fallbacks. I learned to use modern CSS features while providing graceful degradation.</li>
+                    </ol>
+                    <p>These challenges enhanced my understanding of front-end development best practices and the importance of testing across different environments and devices.</p>
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                    <p>All implemented pages adhere to Janet regulations for web page publication through several key measures:</p>
+                    <ul>
+                        <li><strong>Accessibility Compliance:</strong> Pages meet WCAG 2.1 Level AA standards, ensuring accessibility for users with disabilities.</li>
+                        <li><strong>Data Protection:</strong> The contact form includes appropriate disclaimers about data usage, and no personal information is stored without consent, complying with data protection regulations.</li>
+                        <li><strong>Proper Attribution:</strong> All external resources (fonts, icons) are properly licensed and attributed.</li>
+                        <li><strong>Responsive Design:</strong> All pages are fully responsive and functional across devices, meeting Janet's requirements for universal access.</li>
+                        <li><strong>Valid HTML/CSS:</strong> All code passes W3C validation, ensuring standards compliance.</li>
+                        <li><strong>Security Measures:</strong> Forms include appropriate input validation to prevent common security issues.</li>
+                    </ul>
+                    <p>Through careful implementation and testing, the website meets all institutional requirements while providing an engaging user experience.</p>
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                <p>Resources used in developing these pages:</p>
+                    <ul class="ref">
+                        <li>MDN Web Docs (2025) <i>CSS Grid Layout.</i> Available at: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout">https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout</a> (Last accessed: 8 Mar 2025).</li>
+                        <li>Font Awesome (2025) <i>Font Awesome 6.7.2.</i> Available at: <a href="https://fontawesome.com/">https://fontawesome.com/</a> (Last accessed: 7 Mar 2025).</li>
+                        <li>W3C (2025) <i>Web Content Accessibility Guidelines (WCAG) 2.1.</i> Available at: <a href="https://www.w3.org/TR/WCAG21/">https://www.w3.org/TR/WCAG21/</a> (Last accessed: 5 Mar 2025).</li>
+                        <li>United Nations (2025) <i>Sustainable Development Goals.</i> Available at: <a href="https://sdgs.un.org/goals">https://sdgs.un.org/goals</a> (Last accessed: 4 Mar 2025).</li>
+                    </ul>
+            </section>
+
+           
+
+        
+    <!-- Footer section -->
+    <footer>
+        <div class="footer-container">
+            <!-- Social media links -->
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <!-- Footer copyright text -->
+            <p class="footer-text">© 2025 Energy for All. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

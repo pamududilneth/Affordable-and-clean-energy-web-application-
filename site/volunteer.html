@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer for Sustainable Energy</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('assets/volunteer-bg.jpeg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+	margin: 0;
+    padding: 0;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color:#fdb80b;
+}
+h1 {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color:#fdb80b;
+}
+
+/*scrollable area*/
+.scroll-container {
+    margin:auto;
+    width: 98%;
+    height: 500px;
+    overflow-y: auto;
+    padding: 10px;
+    background: transparent;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgb(0, 0, 0);
+    scrollbar-color: #fdb80b #33322ce4;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.card {
+    padding: 15px;
+    background: #33322ce4;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px #8d6d0e;
+        }
+
+.card img {
+    width: 40%;
+    height: 32%;
+    border-radius: 1px;
+    border-radius: 8px;
+}
+
+.details, .program-info {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.card-buttons button {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.view-btn {
+    background: #c99a0c;
+    color: white;
+}
+
+.apply-btn {
+    background: #8d6d0e;
+    color: white;
+}
+
+/* Reviews & Feedback Side by Side */
+.reviews-feedback-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Reviews Section */
+.reviews-section {
+    flex: 1;
+    color: white;
+    max-width: 50%;
+    background: #33322ce4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgb(0, 0, 0);
+}
+
+.review-card {
+    background: #413f38d6;
+    color:white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px #8d6d0e;
+}
+
+.profile-pic{
+    width:5%;
+}
+
+/* Feedback Form Section */
+.feedback-form {
+    flex: 1;
+    max-width: 50%;
+    height:260px;
+    background: #33322ce4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+.logo-text h2 {
+    font-family: "Times New Roman", Times, serif;
+    color: white;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-left: 70px;
+    
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+    padding: 5px;
+resize:none;
+}
+
+.submit-btn {
+    background: #fdb80b;
+    color: white;
+    width: 30%;
+    padding: 8px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: rgb(141, 109, 14);
+    color: white;
+    width: 30%;
+    padding: 8px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body  >
+
+         <!-- Header section containing navigation menu -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+<img align="left" src="assets/logo.png" width=225" >
+
+            </a>
+
+            <!-- Menu checkbox for mobile responsiveness -->
+            <input type="checkbox" id="check">
+
+            <!-- Navigation menu -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li class="nav-item"><a href="table.html" class="nav-link">Table</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">User Profile</a></li>
+                <li class="nav-item"><a href="feedback.html" class="nav-link">Feedback</a></li>
+                <li class="nav-item"><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+                <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+                <!-- Close button for mobile menu -->
+                <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+            </ul>
+
+            <!-- Open menu button (hamburger icon) -->
+            <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+        </nav>
+    </header>
+
+	  <!-- Main content section -->
+<main>
+<br><br><br><br><br>
+        <h1>Volunteer for Sustainable Energy</h1><br>
+            <h2>Explore Volunteering Programs</h2>
+
+<!-- Scrollable Area -->
+   <div class="scroll-container">
+        <div class="card-container">
+
+<!-- First Card: Solar Panel Installation -->
+<div class="card">
+    <img src="assets/solar-installation.jpg" alt="Solar Panel Installation">
+    <h3>Solar Panel Installation</h3>
+    <p>Assist with installing solar panels in rural areas, providing sustainable energy to homes, schools, and clinics.</p>
+    <div class="details">
+        <span>⚡ Increases access to energy</span>
+        <span>⏳ 3-5 hours/day</span>
+        <span>💰 From £310</span>
+    </div>
+    <div class="program-info">
+        <p><strong>Duration:</strong> 2-6 weeks</p>
+        <p><strong>Program Fee:</strong> £435 (£31/day)</p>
+    </div>
+    <div class="card-buttons">
+        <button class="view-btn">View Project</button>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+
+<!-- Second Card: Energy Education Workshops -->
+<div class="card">
+    <img src="assets/energy-education.jpg" alt="Energy Education Workshops">
+    <h3>Energy Education Workshops</h3>
+    <p>Teach communities about renewable energy, energy efficiency, and sustainability through interactive workshops.</p>
+    <div class="details">
+        <span>📚 Educates communities</span>
+        <span>⏳ 2-4 hours/day</span>
+        <span>💰 From £280</span>
+    </div>
+    <div class="program-info">
+        <p><strong>Duration:</strong> 1-4 weeks</p>
+        <p><strong>Program Fee:</strong> From £310</p>
+    </div>
+    <div class="card-buttons">
+        <button class="view-btn">View Project</button>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+
+<!-- Third Card: Wind Energy Maintenance Support -->
+<div class="card">
+    <img src="assets/wind-energy-maintenance.jpg" alt="Wind Energy Maintenance Support">
+    <h3>Wind Energy Maintenance Support</h3>
+    <p>Help maintain and optimize wind turbines, assist with maintenance, and raise awareness of wind energy benefits.</p>
+    <div class="details">
+        <span>⚡ Increases access to energy</span>
+        <span>⏳ 3-5 hours/day</span>
+        <span>💰 From £310</span>
+    </div>
+    <div class="program-info">
+        <p><strong>Duration:</strong> 3-5 weeks</p>
+        <p><strong>Program Fee:</strong> £435 (£31/day)</p>
+    </div>
+    <div class="card-buttons">
+        <button class="view-btn">View Project</button>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+
+<!-- Fourth Card: Community Microgrid Development -->
+<div class="card">
+    <img src="assets/microgrid.jpg" alt="Community Microgrid Development">
+    <h3>Community Microgrid Development</h3>
+    <p>Assist in developing decentralized microgrids to provide reliable energy to off-grid communities.</p>
+    <div class="details">
+        <span>⚡ Increases access to energy</span>
+        <span>⏳ 4-8 hours/day</span>
+        <span>💰 From £400</span>
+    </div>
+    <div class="program-info">
+        <p><strong>Duration:</strong> 4-8 weeks</p>
+        <p><strong>Program Fee:</strong> From £450</p>
+    </div>
+    <div class="card-buttons">
+        <button class="view-btn">View Project</button>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+
+<!-- Fifth Card: Hydropower for Rural Development -->
+<div class="card">
+    <img src="assets/hydropower_dev.jpg" alt="Hydropower for Rural Development">
+    <h3>Hydropower for Rural Development</h3>
+    <p>Support the implementation of small-scale hydropower systems to power rural villages.</p>
+    <div class="details">
+        <span>⚡ Increases access to energy</span>
+        <span>⏳ 3-5 hours/day</span>
+        <span>💰 From £320</span>
+    </div>
+    <div class="program-info">
+        <p><strong>Duration:</strong> 2-6 weeks</p>
+        <p><strong>Program Fee:</strong> £450 (£31/day)</p>
+    </div>
+    <div class="card-buttons">
+        <button class="view-btn">View Project</button>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- Sixth Card: Solar-Powered Water Pumping Systems -->
+<div class="card">
+    <img src="assets/solar-water-pump.jpg" alt="Solar-Powered Water Pumping Systems">
+    <h3>Solar-Powered Water Pumping Systems</h3>
+    <p>Assist with the installation and maintenance of solar-powered water pumping systems for rural communities in need of clean water access.</p>
+    <div class="details">
+        <span>💧 Provides clean water</span>
+        <span>⏳ 4-6 hours/day</span>
+        <span>💰 From £350</span>
+    </div>
+    <div class="program-info">
+        <p><strong>Duration:</strong> 3-6 weeks</p>
+        <p><strong>Program Fee:</strong> £400 (£28/day)</p>
+    </div>
+    <div class="card-buttons">
+        <button class="view-btn">View Project</button>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+        </div>
+    </div>
+        <!-- Reviews and Feedback Side by Side -->
+        <div class="reviews-feedback-container">
+            <!-- User Ratings and Reviews Section -->
+            <section class="reviews-section">
+                <h2>User Ratings & Reviews</h2>
+                <p>9.4/10 Exceptional (150 Reviews)</p>
+                <div class="review-card">
+                    <img src="assets/user1.png" alt="User Profile" class="profile-pic">
+                    <h3>"Empowering Communities!"</h3>
+                    <p>Helping install solar panels was life-changing. Seeing families gain access to electricity was amazing! <a "href="#">See More</a></p>
+                    <p><strong>John Doe</strong> - February 10, 2025</p>
+                </div>
+<div class="review-card">
+                    <img src="assets/user1.png" alt="User Profile" class="profile-pic">
+                    <h3>"Brightening Futures!"</h3>
+                    <p>Organizing a solar energy workshop for local schools was incredibly fulfilling! <a href="#" class="yellow">See More</a></p>
+                    <p><strong>Alex Johnson</strong> - February 22, 2025</p>
+                </div>
+                <div class="review-card">
+                    <img src="assets/user1.png" alt="User Profile" class="profile-pic">
+                    <h3>"Sustainable and Rewarding!"</h3>
+                    <p>Teaching kids about renewable energy made me realize how important education is for sustainability. <a href="#" class="yellow">See More</a></p>
+                    <p><strong>Jane Smith</strong> - March 1, 2025</p>
+                </div>
+            </section>
+
+            <!-- Feedback Form Section -->
+            <section class="feedback-form">
+                <h2>Leave a Review</h2>
+                <textarea placeholder="Write your review here..."></textarea>
+                <div class="rating-input">
+                    ⭐ ⭐ ⭐ ⭐ ⭐ <!-- Star rating input (non-functional) -->
+                </div><br>
+                <button class="submit-btn">Submit Feedback</button>
+                <button class="cancel-btn">Cancel</button>
+            </section>
+        </div>
+		</main>
+    <!-- Footer section -->
+    <footer>
+        <div class="footer-container">
+<div class="white-text">
+            <!-- Social media links -->
+
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <!-- Footer copyright text -->
+            <p class="footer-text">&copy; 2025 Energy for All. All Rights Reserved.</p>
+<br>
+        </div>
+        <!-- Page Editors Links for different team members -->
+        <nav>
+            <a href="pageEditor_ST1.html">Student 1 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST2.html">Student 2 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST3.html">Student 3 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST4.html">Student 4 - Editor Page</a> <strong>|</strong>
+        </nav></div>
+    </footer>
+</body>
+</html>

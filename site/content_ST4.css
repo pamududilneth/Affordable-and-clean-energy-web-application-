@@ -1,0 +1,77 @@
+h1 {
+    text-align: center;
+    color: rgb(253, 184, 11);
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(assets/lightbulb.jpg);
+    color: #333;
+}
+
+.content {
+    padding: 20px;
+}
+
+.section {
+    background: rgba(255, 255, 255, 0.619);
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 800px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+
+.section-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+
+footer {
+    background-color: rgb(253, 184, 11);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.footer-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-socials a {
+    color: white;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: rgb(141, 109, 14);
+}
+
+.footer-text {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}

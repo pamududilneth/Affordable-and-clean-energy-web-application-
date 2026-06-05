@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student 1 - Inuka Wijerathna</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+
+a{
+    color: white;
+}
+h3{
+    color: #fdb80b;
+}
+
+h2.headings1 {
+    color: #fdb80b;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('assets/pageeditor-st1-bg.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+main {
+    flex: 3;
+}
+aside {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+    color: white;
+    margin-bottom: 40px;
+
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+
+}
+section {
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    color: white;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+.ref li{
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+aside a{
+    text-decoration : none;
+}
+
+aside li{
+    padding-bottom: 4px;
+}
+
+.stud {
+    text-align: center;
+    line-height: 0;
+    background-color: #cbccc2ef;
+    color: #fdb80b;
+    margin-top: 8px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+main {
+    flex: 3;
+}
+aside {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+    color: white;
+    margin-bottom: 40px;
+
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+
+}
+section {
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    color: white;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+.ref li{
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+aside a{
+    text-decoration : none;
+}
+
+aside li{
+    padding-bottom: 4px;
+}
+
+.stud {
+    text-align: center;
+    line-height: 0;
+    background-color: #cbccc2ef;
+    color: #fdb80b;
+    margin-top: 8px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    padding: 20px;
+    background: #33322ce4;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #8d6d0e;
+}
+
+/* Fixed Go to Top Button */
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background: #fdb80b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#topBtn:hover {
+    background: #8d6d0e;
+}
+
+/* Fixed Go to Top Button */
+        #topBtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            background: #fdb80b;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+  </style>
+</head>
+<body>    
+   <!-- Header section containing navigation menu -->
+<header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+<img align="left" src="assets/logo.png" width=225" >
+
+            </a>
+
+            <!-- Menu checkbox for mobile responsiveness -->
+            <input type="checkbox" id="check">
+
+            <!-- Navigation menu -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li class="nav-item"><a href="table.html" class="nav-link">Table</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">User Profile</a></li>
+                <li class="nav-item"><a href="feedback.html" class="nav-link">Feedback</a></li>
+                <li class="nav-item"><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+                <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+                <!-- Close button for mobile menu -->
+                <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+            </ul>
+
+            <!-- Open menu button (hamburger icon) -->
+            <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+        </nav>
+    </header>
+       <main><br><br><br><br><br>
+    <section class="stud">
+        <h2 class="headings1">Inuka Wijerathna, Student 1</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 class="headings1" id="splash">Splash Screen</h2>
+                    <h3>Technical Description</h3>
+                    <p><ul>
+                        <li>HTML Structure & Layout</li>
+                        <ul>
+                        <li><code>&lt;div class="splash-container"&gt;</code> - Uses Flexbox to center content vertically and horizontally.</li>
+                        <li><code>&lt;meta http-equiv="refresh" content="4; url=home.html"&gt;</code> - Implements an auto-redirect to another page after 4 seconds.</li>
+                        </ul>
+                        
+                        
+                        <li>CSS Styling & Design</li>
+                        
+                        <ul>
+                        <li>Background Image (<code>background: url() no-repeat center center/cover</code>) - Creates a visually appealing full-screen splash effect.</li>
+                        <li>Opacity Effect (<code>background: rgba(0, 0, 0, 0)</code>) - Ensures text remains readable while allowing background visibility.</li>
+                        </ul>
+                        
+                        <li>Animation & Interactivity</li>
+                        
+                        <ul>
+                        <li>Loader (<code>.loader</code>) - A spinning animation using @keyframes spin to indicate a loading effect.</li>
+                        <li>Border Animation (<code>border-top: 5px solid white</code>) - Creates a rotating effect to enhance user engagement.</li>
+                        </ul>
+                        
+                        <li>Typography & Readability</li>
+                        
+                        <ul>
+                        <li>Large Heading (<code>.title { font-size: 2.5em; }</code>) - Ensures the message is bold and clear.</li>
+                        <li>Line Spacing (<code>line-height: 2</code>) - Improves readability for group member names.</li>
+                        </ul>
+                        
+                        <li>Responsive Design & Accessibility</li>
+                        <ul>
+                        <li>Viewport Meta (<code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code>) - Ensures mobile compatibility.</li>
+                        </ul></ul></p>
+                    
+                    <a href="splash.html"><h3>Go To Splash Screen</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+                        
+                    <a href="validation_ST1.html"><h3>Go To Validation Page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+                    
+            </section>
+
+            <section>
+                <h2 class="headings1" id="volunteer">Volunteer Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>
+                            <ul>
+                            <li>HTML Structure & Layout</li>
+                            <ul>
+                            <li><code>&lt;div class="card-container"&gt;</code> - Uses CSS Grid to arrange volunteer program cards.</li>
+                            <li><code>&lt;section class="reviews-feedback-container"&gt;</code> - Flexbox aligns reviews and feedback side by side.</li>
+                            </ul>
+                            <li>CSS Styling & Design</li>
+                            <ul>
+                            <li>Background (<code>background-image</code>) - Adds a fixed background image for a visually engaging look.</li>
+                            <li>Box Shadow (<code>box-shadow</code>) - Enhances cards and containers for a modern, elevated effect.</li>
+                            </ul>
+                            <li>Interactivity & Accessibility</li>
+                            <ul>
+                            <li>Buttons (<code>&lt;button&gt;</code> with hover effects) - Styled for interaction using background colors.</li>
+                            <li>Scrollable Container (<code>overflow-y: auto</code>) - Allows smooth scrolling for program listings.</li>
+                            </ul>
+                            <li>Typography & Readability</li>
+                            <ul>
+                            <li>Custom Fonts (<code>font-family</code>) - Ensures a clean and professional look.</li>
+                            <li>Text Alignment (<code>text-align: center</code>) - Improves readability for headings and section titles.</li>
+                            </ul>
+                            <li>Consistent Color Scheme</li>
+                            <ul>
+                            <li>Primary Colors (<code>#fdb80b, #8d6d0e</code>) - Creates a cohesive, energy-related theme.</li>
+                            <li>Contrast (<code>color: white on dark backgrounds</code>) - Ensures readability and accessibility.</li>
+                        </ul></ul></p> 
+
+                        <a href="volunteer.html"><h3>Go To Volunteer Page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+                        
+                        <a href="validation_ST1.html"><h3>Go To Validation Page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+                          
+            </section>
+
+            <section>
+                <h2 class="headings1" id="content">Content Page</h2>
+                    <h3>Technical Description</h3>
+                        <p><ul><li>HTML Structure & Layout</li>
+                            <ul>
+                            <li><code>&lt;header&gt;</code> & <code>&lt;nav&gt;</code> - Implements a navigation bar with links for smooth user experience.</li>
+                            <li><code>&lt;section&gt;</code> - Organizes content into clearly structured sections for readability.</li>
+                            <li><code>&lt;footer&gt;</code> - Contains social media links and editor page references for additional engagement.</li>
+                            </ul>
+                            <li>CSS Styling & Design</li>
+                            <ul>
+                            <li>Background (<code>background-image: url('assets/content-st1-bg.jpg');</code>) - Sets a fixed background to enhance aesthetics.</li>
+                            <li>Box Shadow (<code>box-shadow: 0 2px 8px #8d6d0e;</code>) - Adds depth and contrast to section elements.</li>
+                            </ul>
+                            <li>Navigation & Accessibility</li>
+                            <ul>
+                            <li>Mobile Menu (<code>&lt;input type="checkbox" id="check"&gt;</code>) - Uses a checkbox hack to enable a responsive navigation menu.</li>
+                            <li>Font Awesome (<code>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/..."&gt;</code>) - Adds icons for navigation and footer links.</li>
+                            </ul>
+                            <li>Typography & Readability</li>
+                            <ul>
+                            <li>Highlighted Headings (h2 { color: #fdb80b; border-bottom: 2px solid #fdb80b; }</code>) - Enhances section titles for easy skimming.</li>
+                            <li>Line Spacing (<code>line-height: 1.6;</code>) - Improves text readability.</li>
+                            </ul>
+                            <li>Interactivity & User Experience</li>
+                            <ul>
+                            <li>Fixed Scroll Button (<code>#topBtn { position: fixed; bottom: 20px; right: 20px; }</code>) - Ensures quick navigation back to the top.</li>
+                            <li>Smooth Scrolling (<code>window.scrollTo({top: 0, behavior: 'smooth'})</code>) - Provides aesthetic navigation experience.</li>
+                            </ul></ul></p> 
+
+                        <a href="content_ST1.html"><h3>Go To Content Page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+                        
+                        <a href="validation_ST1.html"><h3>Go To Validation Page</h3> </a><!-- Update the path to link the Page Editor with the splash page -->
+                          
+            </section>
+
+            <section>
+                <h2 class="headings1">Accessibility</h2>
+                <p>Accessibility was a key consideration in the development of these pages:                </p>
+                <ul><li>Semantic HTML: Used throughout to provide clear structure and meaning to content.</li>
+                    <li>Color Contrast: Ensured sufficient contrast between text and background colors.</li>
+                    <li>Alternative Text: Provided for all images, including descriptive captions where necessary.</li>
+                    <li>Keyboard Navigation: All interactive elements are accessible via keyboard.</li>
+                    <li>ARIA Labels: Used where necessary to provide additional context for screen readers.</li>
+                    <li>Responsive Design: Ensures content is accessible on various device sizes and orientations.</li>                </ul>
+            </section>
+        <section>
+                <h2 class="headings1" id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>
+                       <h4>Ensuring Sufficient Color Contrast</h4>
+                        <ul>
+                    <li>Issue: Insufficient color contrast between text and background can make reading difficult for users with low vision or color blindness.</li>
+                    <li>Solution: The website uses high-contrast combinations (e.g., white text on a dark background) and yellow/gold highlights to ensure text is legible for all users, meeting accessibility guidelines for contrast.   </li>
+                    </ul>
+                    <h4>Managing Dynamic Content Updates</h4>
+                    <ul>
+                        <li>Issue: Dynamic content (e.g., updating content without page reloads) can confuse screen reader users if not properly handled.</li>
+                        <li>Solution: The page ensures that static content updates, like menu items, are clearly labeled and accessible via ARIA roles, helping screen readers interpret and announce dynamic changes.</li>
+                </ul>
+                <h4>Ensuring Proper Semantic HTML Structure</h4>
+                <ul>
+            <li>Issue: Without a well-structured document, screen readers may struggle to navigate the page logically, making it difficult for users with disabilities to find important content.</li>
+            <li>Solution: The webpage uses semantic HTML tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code>, which helps screen readers understand the layout and content hierarchy, improving navigation and accessibility.</p> 
+            </section>
+
+            <section>
+                <h2 class="headings1" id="compliance"> Compliance</h2>
+                    <p>All pages I developed were created with accessibility in mind, following WCAG guidelines:
+<ul>
+                        <li>Semantic HTML structure for clear content hierarchy</li>
+                        <li>Appropriate alt text for all images</li>
+                        <li>Sufficient color contrast (verified with contrast checkers)</li>
+                        <li>Keyboard navigation for all interactive elements</li>
+                        <li>ARIA labels where appropriate</li>
+                        <li>Responsive design that works on all devices</li>
+                        <li>Text resizing without loss of functionality</li></ul>
+                        The SVG sitemap was particularly challenging from an accessibility perspective, but I ensured it was navigable via keyboard and provided text alternatives for the visual representation.</p> 
+
+                    
+            </section>
+
+            <section>
+                <h2 class="headings1" id="ref">References</h2>
+                <ol class="ref">
+                    <li class="refli">W3C. (2023). <a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank">Web Content Accessibility Guidelines (WCAG) Overview</a>. Web Accessibility Initiative.</li>
+                    <li class="refli">MDN Web Docs. (2023). <a href="https://developer.mozilla.org/en-US/docs/Web/SVG" target="_blank">SVG: Scalable Vector Graphics</a>. Mozilla Developer Network.</li>
+                    <li class="refli">CSS-Tricks. (2022). <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" target="_blank">A Complete Guide to Flexbox</a>. CSS-Tricks.</li>
+                    <li class="refli">IUCN. (2023). <a href="https://www.iucn.org/theme/marine-and-polar/our-work/marine-protected-areas" target="_blank">Marine Protected Areas</a>. International Union for Conservation of Nature.</li>
+            </section>
+
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core Pages Developed:</h3>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li color="white">Student 1</li>
+                    <ul> 
+                        <li><a href="#splash">Splash page</a></li>
+                        <li><a href="#volunteer">Volunteer page</a></li>
+                        <li><a href="#content">Content page</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul>
+                        <li><a href="home.html">Home page </a></li>
+                        <li><a href="table.html">Table page</a></li>
+                        <li><a href="content_ST2.html">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul>
+                        <li><a href="#">Feedback page</a> </li>
+                        <li><a href="feedback.html">Team page</a></li>
+                        <li><a href="content_ST3.html">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul>
+                        <li><a href="profile.html">Profile page </a></li>
+                        <li><a href="sitemap.html">Sitemap page</a></li>
+                        <li><a href="content_ST4.html">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div></main>
+    
+    <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">Go to Top</button>
+    <!-- Footer section -->
+    <footer>
+        <div class="footer-container">
+
+            <!-- Social media links -->
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <!-- Footer copyright text -->
+            <p class="footer-text">&copy; 2025 Energy for All. All Rights Reserved.</p>
+<br>
+        </div>
+        <!-- Page Editors Links for different team members -->
+        <nav>
+            <a href="pageEditor_ST1.html">Student 1 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST2.html">Student 2 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST3.html">Student 3 - Editor Page</a> <strong>|</strong>
+            <a href="pageEditor_ST4.html">Student 4 - Editor Page</a> <strong>|</strong>
+        </nav>
+    </footer>
+        
+</body>
+</html>
